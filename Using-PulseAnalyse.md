@@ -21,3 +21,5 @@ PulseAnalyse can be used to analyse either a single pulse wave, or a pulsatile s
 At its simplest, PulseAnalyse can be called using
 
 ``[pw_inds,fid_pts] = PulseAnalyse(S);``
+
+This will calculate the pulse wave indices (*pw_inds*) and provide the amplitudes and timings of the fiducial points (*fid_pts*) on the pulse wave (or pulsatile signal) provided by *S*.
