@@ -27,7 +27,7 @@ In order to recreate the plot of a single pulse wave shown above, you will need 
 
 ### Understanding the results
 
-Here, the red circles show three fiducial points on the pulse wave:
+Referring to the plot of a single pulse wave: Here, the red circles show three fiducial points on the pulse wave:
 * *s*: the systolic peak
 * *dia*: the diastolic peak
 * *dic*: the approximate location of the dicrotic notch
