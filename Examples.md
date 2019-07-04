@@ -137,7 +137,7 @@ To run the example:
 
 High Quality Pulse Wave    |  Low Quality Pulse Wave
 :-------------------------:|:-------------------------:
-![](https://user-images.githubusercontent.com/9865941/60675599-a5689400-9e74-11e9-97d6-34578f053c30.png)  |  ![](https://user-images.githubusercontent.com/9865941/60677140-98e63a80-9e78-11e9-893d-26874f4cf526.png)
+![](https://user-images.githubusercontent.com/9865941/60677135-95eb4a00-9e78-11e9-9e87-cf402f2347b7.png)  |  ![](https://user-images.githubusercontent.com/9865941/60677140-98e63a80-9e78-11e9-893d-26874f4cf526.png)
 
 ### Context
 
