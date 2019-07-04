@@ -15,7 +15,7 @@ Here, the red circles show three fiducial points on the pulse wave:
 
 In addition, five pulse wave indices have been calculated:
 * *CT*: the crest time
-* *&Delta T*: the time between systolic and diastolic peaks
+* *&Delta;T*: the time between systolic and diastolic peaks
 * *Systole*: the approximate duration of systole
 * *Diastole*: the approximate duration of diastole
 * *RI*: the amplitude of the diastolic peak, which is used to calculate the reflection index.
