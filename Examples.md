@@ -91,10 +91,11 @@ The data used in this example is taken from the [PPG Diary Project](https://pete
 You could extend this by:
 
 * Quantifying the percentage of variation in pulse wave duration which is associated with the duration of systole and diastole respectively in this recording. Consider:
+
 ```temp = corrcoef(pw_inds.T.raw, pw_inds.t_sys.raw); fprintf(['\n Proportion explained by duration of systole = ' num2str(100*temp(2)^2) ' %'])```
 ```temp = corrcoef(pw_inds.T.raw, pw_inds.t_dia.raw); fprintf(['\n Proportion explained by duration of diastole = ' num2str(100*temp(2)^2) ' %'])```
 
-* Consider: Why do the two not add up to 100 %?
+* Consider: Why do the two proportions not add up to 100 %?
 
 ## Analysing an hour-long recording
 
