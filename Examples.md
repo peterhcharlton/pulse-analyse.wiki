@@ -4,9 +4,21 @@ This page provides a range of examples to allow users to quickly start using Pul
 
 ## Analysing a single pulse wave
 
-In this example a single pulse wave (corresponding to one heart beat) is analysed: the fiducial points are identified, and pulse wave indices are calculated.
+In this example a single pulse wave (corresponding to one heart beat) is analysed: the fiducial points are identified, and pulse wave indices are calculated. The results are shown in the plot below:
 
 ![image](https://user-images.githubusercontent.com/9865941/60646997-9530c480-9e34-11e9-92d9-6bb698c6194c.png)
+
+Here, the red circles show three fiducial points on the pulse wave:
+* *s*: the systolic peak
+* *dia*: the diastolic peak
+* *dic*: the approximate location of the dicrotic notch
+
+In addition, five pulse wave indices have been calculated:
+* *CT*: the crest time
+* *\Delta T*: the time between systolic and diastolic peaks
+* *Systole*: the approximate duration of systole
+* *Diastole*: the approximate duration of diastole
+* *RI*: the amplitude of the diastolic peak, which is used to calculate the reflection index.
 
 ## Analysing a 1-minute recording
 
