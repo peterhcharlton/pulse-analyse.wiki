@@ -2,7 +2,7 @@
 
 This page provides a range of examples to allow users to quickly start using PulseAnalyse, and also to demonstrate its functionality.
 
-## Analysing a single pulse wave
+## 1) Analysing a single pulse wave
 
 In this example PulseAnalyse is used to analyse a single pulse wave (corresponding to one heart beat): it identifies the fiducial points, and calculates pulse wave indices. The results are shown in the plot below:
 
@@ -22,13 +22,24 @@ In addition, five pulse wave indices have been calculated:
 
 ### Running the example
 
+To run the example:
+* [download PulseAnalyse](https://peterhcharlton.github.io/pulse-analyse/download.html)
+* Open *PulseAnalyse.m* in Matlab &reg;
+* Run PulseAnalyse
+
+This will produce two plots showing the identification of fiducial points on the pulse wave, and the pulse wave indices measured from the fiducial points:
+
+Fiducial Points            |  Pulse Wave Indices
+:-------------------------:|:-------------------------:
+![](https://user-images.githubusercontent.com/9865941/60661528-ff0b9700-9e51-11e9-8501-ae4802a76155.png)  |  ![](https://user-images.githubusercontent.com/9865941/60661539-0632a500-9e52-11e9-9d51-bb04845c3440.png)
+
 ### Context
 
 The data used in this example is taken from the [PPG Diary Project](https://peterhcharlton.github.io/ppg-diary/index.html). It is a recording of a single pulse wave, measured using photoplethysmography (the technology used in pulse oximeters) at the thumb whilst the subject was asleep. It is representative of a healthy subject.
 
 ### Taking it further
 
-## Analysing a 1-minute recording
+## 2) Analysing a 1-minute recording
 
 ## Analysing an hour-long recording
 
