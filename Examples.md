@@ -133,11 +133,15 @@ To run the example:
 
 ### Understanding the results
 
-94% of the pulse waves in this hour long recording were deemed to be of high quality by PulseAnalyse (obtained using `100*mean(pulses.quality)`).
+94% of the pulse waves in this hour long recording were deemed to be of high quality by PulseAnalyse (obtained using `100*mean(pulses.quality)`). The examples below show pulse waves identified as high and low quality, where the low quality pulse wave has a quite different shape.
 
 High Quality Pulse Wave    |  Low Quality Pulse Wave
 :-------------------------:|:-------------------------:
 ![](https://user-images.githubusercontent.com/9865941/60677135-95eb4a00-9e78-11e9-9e87-cf402f2347b7.png)  |  ![](https://user-images.githubusercontent.com/9865941/60677140-98e63a80-9e78-11e9-893d-26874f4cf526.png)
+
+These examples were obtained using:
+
+```ftsize = 16; pulse_no = [1410,1421]; for s = 1 : length(pulse_no), figure, rel_els = pulses.onsets(pulse_no(s)):pulses.onsets(pulse_no(s)+1); if pulses.quality(pulse_no(s)), color = 'b'; else, color = 'r'; end, t = [0:length(rel_els)-1]/S.fs; plot(t, sigs.filt(rel_els), color, 'LineWidth', lwidth), set(gca, 'FontSize', ftsize, 'YTick', []), xlabel('Time (s)', 'FontSize', ftsize), ylabel('PPG', 'FontSize', ftsize), xlim([0 t(end)]), box off, end```
 
 ### Context
 
