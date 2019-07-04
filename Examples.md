@@ -45,6 +45,10 @@ The data used in this example is taken from the [PPG Diary Project](https://pete
 
 ### Taking it further
 
+You could extend this by:
+* Plotting the systolic and diastolic areas:
+``options.plot_areas = 1; options.plot_pw_only = 1; PulseAnalyse([], options);``
+
 ## 2) Analysing a 1-minute recording
 
 ## Analysing an hour-long recording
