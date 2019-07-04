@@ -85,7 +85,7 @@ To run the example:
 
 ### Understanding the results
 
-The results provided by PulseAnalyse are helpful for understanding the results. The subject's average heart rate during the minute was 37.3 beats per minute (obtained using `pw_inds.IHR.v`), compared to a usual value of approximately 70 bpm. This corresponds to an average pulse wave duration of 1.61 s (obtained using `pw_inds.T.v`), which is much longer than usual. This explains why the duration of diastole in this plot (approximately 1,200 ms) is much longer than expected. It is interesting to note thought that the duration of systole is not too abnormal, despite the low heart rate. Furthermore, most of the variation in pulse wave duration appears to be explained in variation in the duration of diastole.
+The data provided by PulseAnalyse are helpful for understanding the results. The subject's average heart rate during the minute was 37.3 beats per minute (obtained using `pw_inds.IHR.v`), compared to a usual value of approximately 70 bpm. This corresponds to an average pulse wave duration of 1.61 s (obtained using `pw_inds.T.v`), which is much longer than usual. This explains why the duration of diastole in this plot (approximately 1,200 ms) is much longer than expected. It is interesting to note thought that the duration of systole is not too abnormal, despite the low heart rate. Furthermore, most of the variation in pulse wave duration appears to be explained in variation in the duration of diastole.
 
 *Normal values taken from [this article](https://peterhcharlton.github.io/pwdb/pwdb_article.html).*
 
@@ -113,7 +113,7 @@ In this example, PulseAnalyse is used to analyse a pulse wave recording lasting 
 
 ![image](https://user-images.githubusercontent.com/9865941/60675599-a5689400-9e74-11e9-97d6-34578f053c30.png)
 
-Most of the recording contains high quality pulse wave data, but some of it (shown in red) is low quality. Pulse wave indices extracted from the low quality data may be unreliable.
+Most of the recording contains high quality pulse wave data, but some of it (shown in red) is low quality. Pulse wave indices extracted from the low quality data may be unreliable. One of the features of PulseAnalyse is that it assesses the quality of individual pulse waves, so that any low quality measurements can be excluded from analyses.
 
 ### Running the example
 
@@ -133,9 +133,11 @@ To run the example:
 
 ### Understanding the results
 
-The results provided by PulseAnalyse are helpful for understanding the results. The subject's average heart rate during the minute was 37.3 beats per minute (obtained using `pw_inds.IHR.v`), compared to a usual value of approximately 70 bpm. This corresponds to an average pulse wave duration of 1.61 s (obtained using `pw_inds.T.v`), which is much longer than usual. This explains why the duration of diastole in this plot (approximately 1,200 ms) is much longer than expected. It is interesting to note thought that the duration of systole is not too abnormal, despite the low heart rate. Furthermore, most of the variation in pulse wave duration appears to be explained in variation in the duration of diastole.
+94% of the pulse waves in this hour long recording were deemed to be of high quality by PulseAnalyse (obtained using `100*mean(pulses.quality)`).
 
-*Normal values taken from [this article](https://peterhcharlton.github.io/pwdb/pwdb_article.html).*
+High Quality Pulse Wave    |  Low Quality Pulse Wave
+:-------------------------:|:-------------------------:
+![](https://user-images.githubusercontent.com/9865941/60675599-a5689400-9e74-11e9-97d6-34578f053c30.png)  |  ![](https://user-images.githubusercontent.com/9865941/60677140-98e63a80-9e78-11e9-893d-26874f4cf526.png)
 
 ### Context
 
