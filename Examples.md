@@ -1,6 +1,8 @@
 # Examples
 
-This page provides a range of examples to allow users to quickly start using PulseAnalyse, and also to demonstrate its functionality.
+This page provides a range of examples to allow users to quickly start using PulseAnalyse, and also to demonstrate its functionality. The examples are:
+
+1) Analysing a single pulse wave
 
 ## 1) Analysing a single pulse wave
 
