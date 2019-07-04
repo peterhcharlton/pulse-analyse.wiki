@@ -74,7 +74,7 @@ This plot shows the approximate durations of systole and diastole for each beat 
 ### Running the example
 
 To run the example:
-* Download the sample data file, called *PPGdiary1_1_min_sample.mat*from [DOI: 10.5281/zenodo.3268501](https://doi.org/10.5281/zenodo.3268501).
+* Download the sample data file, called [*PPGdiary1_1_min_sample.mat*](https://zenodo.org/record/3268501/files/PPGdiary1_1_min_sample.mat?download=1), from [DOI: 10.5281/zenodo.3268501](https://doi.org/10.5281/zenodo.3268501).
 * Use PulseAnalyse to analyse the data, using the following command:
 
 ```options.do_plot = 0; [pw_inds, fid_pts, pulses, sigs] = PulseAnalyse(S, options);```
@@ -108,6 +108,50 @@ You could extend this by:
 ---
 
 ## Analysing an hour-long recording
+
+In this example, PulseAnalyse is used to analyse a pulse wave recording lasting for one hour: it checks the signal quality of each pulse wave, identifies the fiducial points, and calculates pulse wave indices. The results are shown in the plot below:
+
+![image](https://user-images.githubusercontent.com/9865941/60669236-b8c03300-9e65-11e9-82bc-2445f870c740.png)
+
+This plot shows the approximate durations of systole and diastole for each beat during the minute recording, estimated from the pulse wave.
+
+### Running the example
+
+To run the example:
+* Download the sample data file, called [*PPGdiary1_1_hour_sample.mat*](https://zenodo.org/record/3268501/files/PPGdiary1_1_hour_sample.mat?download=1), from [DOI: 10.5281/zenodo.3268501](https://doi.org/10.5281/zenodo.3268501).
+* Extract the signal from the *data* variable provided by this file, ready for analysis:
+
+```S.v = data.ppg_ir; S.fs = data.fs;```
+
+* Use PulseAnalyse to analyse the data, using the following command (which will take a short time):
+
+```options.do_plot = 0; [pw_inds, fid_pts, pulses, sigs] = PulseAnalyse(S, options);```
+
+* Make a plot of the hour-long recording, showing the high quality data in blue, and the low quality data in red:
+
+```figure('Position', [20,20, 800,400]), ftsize = 16; t = [0:length(sigs.filt)-1]/(60*sigs.fs); plot(t, sigs.filt), hold on, for pulse_no = 1 : length(pulses.quality)-1, if ~pulses.quality(pulse_no), rel_els = pulses.onsets(pulse_no):pulses.onsets(pulse_no+1); plot(t(rel_els), sigs.filt(rel_els), 'r'), end, end, xlim([0, t(end)]), xlabel('Time (min)', 'FontSize', ftsize), ylabel('PPG signal', 'FontSize', ftsize), set(gca, 'FontSize', ftsize, 'YTick', [], 'XGrid', 'on'), ylim([-1e4, 1e4]), l = legend({'High Quality', 'Low Quality'}); box off```
+
+### Understanding the results
+
+The results provided by PulseAnalyse are helpful for understanding the results. The subject's average heart rate during the minute was 37.3 beats per minute (obtained using `pw_inds.IHR.v`), compared to a usual value of approximately 70 bpm. This corresponds to an average pulse wave duration of 1.61 s (obtained using `pw_inds.T.v`), which is much longer than usual. This explains why the duration of diastole in this plot (approximately 1,200 ms) is much longer than expected. It is interesting to note thought that the duration of systole is not too abnormal, despite the low heart rate. Furthermore, most of the variation in pulse wave duration appears to be explained in variation in the duration of diastole.
+
+*Normal values taken from [this article](https://peterhcharlton.github.io/pwdb/pwdb_article.html).*
+
+### Context
+
+The data used in this example is taken from the [PPG Diary Project](https://peterhcharlton.github.io/ppg-diary/index.html). It is a recording of a single pulse wave, measured whilst the subject was asleep, which may explain in part why the heart rate was slower than usual during this minute, and why the estimated durations of systole and diastole are longer than one might expect. 
+
+### Taking it further
+
+You could extend this by:
+
+* Quantifying the percentage of variation in pulse wave duration which is associated with the duration of systole and diastole respectively in this recording. Consider:
+
+```temp = corrcoef(pw_inds.T.raw, pw_inds.t_sys.raw); fprintf(['\n Proportion explained by duration of systole = ' num2str(100*temp(2)^2) ' %'])```
+
+```temp = corrcoef(pw_inds.T.raw, pw_inds.t_dia.raw); fprintf(['\n Proportion explained by duration of diastole = ' num2str(100*temp(2)^2) ' %'])```
+
+* Consider: Why do the two proportions not add up to 100% ?
 
 ---
 
