@@ -20,6 +20,10 @@ In addition, five pulse wave indices have been calculated:
 * *Diastole*: the approximate duration of diastole
 * *RI*: the amplitude of the diastolic peak, which is used to calculate the reflection index.
 
+### Running the example
+
+### Context
+
 ## Analysing a 1-minute recording
 
 ## Analysing an hour-long recording
