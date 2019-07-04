@@ -23,7 +23,7 @@ Fiducial Points            |  Pulse Wave Indices
 
 In order to recreate the plot of a single pulse wave shown above, you will need to use the following command:
 
-`` options.plot_pw_only = 1; PulseAnalyse(S, options); ``
+`` options.plot_pw_only = 1; PulseAnalyse([], options); ``
 
 ### Understanding the results
 
