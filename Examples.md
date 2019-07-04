@@ -2,8 +2,11 @@
 
 This page provides a range of examples to allow users to quickly start using PulseAnalyse, and also to demonstrate its functionality. The examples are:
 
-1. [Analysing a single pulse wave](https://github.com/peterhcharlton/pulse-analyse/wiki/Examples#1-analysing-a-single-pulse-wave)
-2. [Analysing a 1-minute recording]()
+1. [Analysing a single pulse wave](https://github.com/peterhcharlton/pulse-analyse/wiki/Examples#1-analysing-a-single-pulse-wave): a quick way to start using PulseAnalyse
+2. [Analysing a 1-minute recording](): an introduction to the numerical results provided by PulseAnalyse
+3. [Analysing an hour-long recording](): demonstrates the utility of the signal quality assessment performed by PulseAnalyse
+4. [Calculating indices which require a subject's height](): additional pulse wave indices that can be calculated when the subject's height is known.
+5. [Calculating indices from pressure pulse waves](): an example of ...
 
 ## 1) Analysing a single pulse wave
 
@@ -58,6 +61,7 @@ You could extend this by:
 
 ``` options.save_file = 'single_pw_example'; options.plot_pw_only = 1; options.save_folder = '/Users/petercharlton/Desktop/temp/'; PulseAnalyse([], options); ```
 
+---
 
 ## 2) Analysing a 1-minute recording
 
@@ -101,9 +105,15 @@ You could extend this by:
 
 * Consider: Why do the two proportions not add up to 100% ?
 
+---
+
 ## Analysing an hour-long recording
 
+---
+
 ## Calculating indices which require a subject's height
+
+---
 
 ## Calculating indices from pressure pulse waves
 
