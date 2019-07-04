@@ -78,7 +78,7 @@ To run the example:
 
 ### Understanding the results
 
-The results provided by PulseAnalyse are helpful for understanding the results. The subject's average heart rate during the minute was 37.3 beats per minute (obtained using `pw_inds.IHR.v`), compared to a usual value of approximately 70 bpm. This corresponds to an average pulse wave duration of 1.61 s (obtained using `pw_inds.T.v`), which is much longer than usual. This explains why the duration of diastole in this plot (approximately 1,200 ms) is much longer than expected. It is interesting to note thought that the duration of systole is not too abnormal, despite the low heart rate.
+The results provided by PulseAnalyse are helpful for understanding the results. The subject's average heart rate during the minute was 37.3 beats per minute (obtained using `pw_inds.IHR.v`), compared to a usual value of approximately 70 bpm. This corresponds to an average pulse wave duration of 1.61 s (obtained using `pw_inds.T.v`), which is much longer than usual. This explains why the duration of diastole in this plot (approximately 1,200 ms) is much longer than expected. It is interesting to note thought that the duration of systole is not too abnormal, despite the low heart rate. Furthermore, most of the variation in pulse wave duration appears to be explained in variation in the duration of diastole.
 
 *Normal values taken from [this article](https://peterhcharlton.github.io/pwdb/pwdb_article.html).*
 
@@ -90,7 +90,11 @@ The data used in this example is taken from the [PPG Diary Project](https://pete
 
 You could extend this by:
 
-...
+* Quantifying the percentage of variation in pulse wave duration which is associated with the duration of systole and diastole respectively in this recording. Consider:
+```temp = corrcoef(pw_inds.T.raw, pw_inds.t_sys.raw); fprintf(['\n Proportion explained by duration of systole = ' num2str(100*temp(2)^2) ' %'])```
+```temp = corrcoef(pw_inds.T.raw, pw_inds.t_dia.raw); fprintf(['\n Proportion explained by duration of diastole = ' num2str(100*temp(2)^2) ' %'])```
+
+* Consider: Why do the two not add up to 100 %?
 
 ## Analysing an hour-long recording
 
