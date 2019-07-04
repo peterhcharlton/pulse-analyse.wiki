@@ -8,18 +8,6 @@ In this example PulseAnalyse is used to analyse a single pulse wave (correspondi
 
 ![image](https://user-images.githubusercontent.com/9865941/60646997-9530c480-9e34-11e9-92d9-6bb698c6194c.png)
 
-Here, the red circles show three fiducial points on the pulse wave:
-* *s*: the systolic peak
-* *dia*: the diastolic peak
-* *dic*: the approximate location of the dicrotic notch
-
-In addition, five pulse wave indices have been calculated:
-* *CT*: the crest time
-* *&Delta;T*: the time between systolic and diastolic peaks
-* *Systole*: the approximate duration of systole
-* *Diastole*: the approximate duration of diastole
-* *RI*: the amplitude of the diastolic peak, which is used to calculate the reflection index.
-
 ### Running the example
 
 To run the example:
@@ -32,6 +20,24 @@ This will produce two plots showing the identification of fiducial points on the
 Fiducial Points            |  Pulse Wave Indices
 :-------------------------:|:-------------------------:
 ![](https://user-images.githubusercontent.com/9865941/60661528-ff0b9700-9e51-11e9-8501-ae4802a76155.png)  |  ![](https://user-images.githubusercontent.com/9865941/60661539-0632a500-9e52-11e9-9d51-bb04845c3440.png)
+
+In order to recreate the plot of a single pulse wave shown above, you will need to use the following command:
+
+`` options.plot_pw_only = 1; PulseAnalyse(S, options); ''
+
+### Understanding the results
+
+Here, the red circles show three fiducial points on the pulse wave:
+* *s*: the systolic peak
+* *dia*: the diastolic peak
+* *dic*: the approximate location of the dicrotic notch
+
+In addition, five pulse wave indices have been calculated:
+* *CT*: the crest time
+* *&Delta;T*: the time between systolic and diastolic peaks
+* *Systole*: the approximate duration of systole
+* *Diastole*: the approximate duration of diastole
+* *RI*: the amplitude of the diastolic peak, which is used to calculate the reflection index.
 
 ### Context
 
