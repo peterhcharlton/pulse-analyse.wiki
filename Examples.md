@@ -91,7 +91,7 @@ The data provided by PulseAnalyse are helpful for understanding the results. The
 
 ### Context
 
-The data used in this example is taken from the [PPG Diary Project](https://peterhcharlton.github.io/ppg-diary/index.html). It is a recording of a single pulse wave, measured whilst the subject was asleep, which may explain in part why the heart rate was slower than usual during this minute, and why the estimated durations of systole and diastole are longer than one might expect. 
+The data used in this example is taken from the [PPG Diary Project](https://peterhcharlton.github.io/ppg-diary/index.html). The recording was taken whilst the subject was asleep, which may explain in part why the heart rate was slower than usual during this minute, and why the estimated durations of systole and diastole are longer than one might expect. 
 
 ### Taking it further
 
@@ -133,7 +133,7 @@ To run the example:
 
 ### Understanding the results
 
-94% of the pulse waves in this hour long recording were deemed to be of high quality by PulseAnalyse (obtained using `100*mean(pulses.quality)`). The examples below show pulse waves identified as high and low quality, where the low quality pulse wave has a quite different shape.
+94% of the pulse waves in this hour long recording were deemed to be of high quality by PulseAnalyse (obtained using `100*mean(pulses.quality)`). The examples below show pulse waves identified as high and low quality, where the low quality pulse wave has a quite different shape. The different shape was recognised by the algorithm, and flagged as low quality.
 
 High Quality Pulse Wave    |  Low Quality Pulse Wave
 :-------------------------:|:-------------------------:
@@ -145,19 +145,13 @@ These examples were obtained using:
 
 ### Context
 
-The data used in this example is taken from the [PPG Diary Project](https://peterhcharlton.github.io/ppg-diary/index.html). It is a recording of a single pulse wave, measured whilst the subject was asleep, which may explain in part why the heart rate was slower than usual during this minute, and why the estimated durations of systole and diastole are longer than one might expect. 
+The data used in this example is taken from the [PPG Diary Project](https://peterhcharlton.github.io/ppg-diary/index.html). It is a recording of pulse waves acquired for an hour whilst the subject was asleep. This may explain why such a high proportion of the data was of high quality. In contrast, recordings acquired during movement (such as walking or running) tend to be of lower quality.
 
 ### Taking it further
 
 You could extend this by:
 
-* Quantifying the percentage of variation in pulse wave duration which is associated with the duration of systole and diastole respectively in this recording. Consider:
-
-```temp = corrcoef(pw_inds.T.raw, pw_inds.t_sys.raw); fprintf(['\n Proportion explained by duration of systole = ' num2str(100*temp(2)^2) ' %'])```
-
-```temp = corrcoef(pw_inds.T.raw, pw_inds.t_dia.raw); fprintf(['\n Proportion explained by duration of diastole = ' num2str(100*temp(2)^2) ' %'])```
-
-* Consider: Why do the two proportions not add up to 100% ?
+* Looking to see whether you agree with the algorithm's classification of pulse waves as high or low quality.
 
 ---
 
