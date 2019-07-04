@@ -41,7 +41,7 @@ In addition, five pulse wave indices have been calculated:
 
 ### Context
 
-The data used in this example is taken from the [PPG Diary Project](https://peterhcharlton.github.io/ppg-diary/index.html). It is a recording of a single pulse wave, measured using photoplethysmography (the technology used in pulse oximeters) at the thumb whilst the subject was asleep. It is representative of a healthy subject.
+The data used in this example is taken from the [PPG Diary Project](https://peterhcharlton.github.io/ppg-diary/index.html). It is a recording of a single pulse wave, measured using photoplethysmography (the technology used in pulse oximeters) at the thumb whilst the subject was asleep.
 
 ### Taking it further
 
@@ -60,49 +60,36 @@ You could extend this by:
 
 In this example PulseAnalyse is used to analyse a pulse wave recording lasting for one minute: it identifies the fiducial points, and calculates pulse wave indices. The results are shown in the plot below:
 
-![image](https://user-images.githubusercontent.com/9865941/60646997-9530c480-9e34-11e9-92d9-6bb698c6194c.png)
+![image](https://user-images.githubusercontent.com/9865941/60669236-b8c03300-9e65-11e9-82bc-2445f870c740.png)
+
+This plot shows the approximate durations of systole and diastole for each beat during the minute recording, estimated from the pulse wave.
 
 ### Running the example
 
 To run the example:
-* [download PulseAnalyse](https://peterhcharlton.github.io/pulse-analyse/download.html)
-* Open *PulseAnalyse.m* in Matlab &reg;
-* Run PulseAnalyse
+* Download the sample data file, called *PPGdiary1_1_min_sample.mat*from [DOI: 10.5281/zenodo.3268501](https://doi.org/10.5281/zenodo.3268501).
+* Use PulseAnalyse to analyse the data, using the following command:
 
-This will produce two plots showing the identification of fiducial points on the pulse wave, and the pulse wave indices measured from the fiducial points:
+```options.do_plot = 0; [pw_inds, fid_pts, pulses, sigs] = PulseAnalyse(S, options);```
 
-Fiducial Points            |  Pulse Wave Indices
-:-------------------------:|:-------------------------:
-![](https://user-images.githubusercontent.com/9865941/60661528-ff0b9700-9e51-11e9-8501-ae4802a76155.png)  |  ![](https://user-images.githubusercontent.com/9865941/60661539-0632a500-9e52-11e9-9d51-bb04845c3440.png)
+* Make a plot of how the approximate durations of systole and diastole vary throughout the minute recording:
 
-In order to recreate the plot of a single pulse wave shown above, you will need to use the following command:
-
-`` options.plot_pw_only = 1; PulseAnalyse([], options); ``
+```figure('Position', [20,20,650,450]), t = [0:length(S.v)-1]/S.fs; lwidth = 2; ftsize = 16; plot(t(pulses.onsets(1:end-1)), 1000*pw_inds.t_dia.raw, 'b', 'LineWidth', lwidth), hold on, plot(t(pulses.onsets(1:end-1)), 1000*pw_inds.t_sys.raw, 'r', 'LineWidth', lwidth), xlabel('Time (s)', 'FontSize', ftsize), ylabel('Approximate durations (ms)', 'FontSize', ftsize), legend({'Diastole', 'Systole'}, 'Location', 'East'), set(gca, 'FontSize', ftsize), box off```
 
 ### Understanding the results
 
-Referring to the plot of a single pulse wave: Here, the red circles show three fiducial points on the pulse wave:
-* *s*: the systolic peak
-* *dia*: the diastolic peak
-* *dic*: the approximate location of the dicrotic notch
+...
 
-In addition, five pulse wave indices have been calculated:
-* *CT*: the crest time
-* *&Delta;T*: the time between systolic and diastolic peaks
-* *Systole*: the approximate duration of systole
-* *Diastole*: the approximate duration of diastole
-* *RI*: the amplitude of the diastolic peak, which is used to calculate the reflection index.
 
 ### Context
 
-The data used in this example is taken from the [PPG Diary Project](https://peterhcharlton.github.io/ppg-diary/index.html). It is a recording of a single pulse wave, measured using photoplethysmography (the technology used in pulse oximeters) at the thumb whilst the subject was asleep. It is representative of a healthy subject.
+The data used in this example is taken from the [PPG Diary Project](https://peterhcharlton.github.io/ppg-diary/index.html). It is a recording of a single pulse wave, measured whilst the subject was asleep. The subject's average heart rate during the minute was 37.3 beats per minute (obtained from `pw_inds.IHR.v`).
 
 ### Taking it further
 
 You could extend this by:
-* Plotting the systolic and diastolic areas:
 
-``` options.plot_areas = 1; options.plot_pw_only = 1; PulseAnalyse([], options); ```
+...
 
 ## Analysing an hour-long recording
 
