@@ -111,7 +111,7 @@ You could extend this by:
 
 In this example, PulseAnalyse is used to analyse a pulse wave recording lasting for one hour: it checks the signal quality of each pulse wave, identifies the fiducial points, and calculates pulse wave indices. The results are shown in the plot below:
 
-![image](https://user-images.githubusercontent.com/9865941/60669236-b8c03300-9e65-11e9-82bc-2445f870c740.png)
+![image](https://user-images.githubusercontent.com/9865941/60675599-a5689400-9e74-11e9-97d6-34578f053c30.png)
 
 This plot shows the approximate durations of systole and diastole for each beat during the minute recording, estimated from the pulse wave.
 
