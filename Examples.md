@@ -157,6 +157,33 @@ You could extend this by:
 
 ## Calculating indices which require a subject's height
 
+For this example, we'll repeat the analysis conducted in [Example 1](https://github.com/peterhcharlton/pulse-analyse/wiki/Examples#1-analysing-a-single-pulse-wave), but this time we'll include the subject's height, with which the Stiffness Index, a commonly used pulse wave index, can be calculated.
+
+### Running the example
+
+To run the example:
+* Download the sample data file, called [*PPGdiary1_1_pulse_sample.mat*](https://zenodo.org/record/3268501/files/PPGdiary1_1_pulse_sample.mat?download=1), from [DOI: 10.5281/zenodo.3268501](https://doi.org/10.5281/zenodo.3268501).
+
+* Open the file, and use PulseAnalyse to analyse the pulse wave, using the following command:
+
+```[pw_inds, fid_pts, pulses, sigs] = PulseAnalyse(S);```
+
+* Look at the value of `pw_inds.SI.v`. It is currently a *NaN*, indicating that it could not be calculated.
+
+* Repeat the analysis, but this time include the subject's height in the signal structure (here, a height of 1.75m is used as an example):
+
+```S.ht = 1.75; [pw_inds, fid_pts, pulses, sigs] = PulseAnalyse(S);```
+
+* Look again at the value of `pw_inds.SI.v`. It is now 4.86 m/s.
+
+### Understanding the results
+
+The stiffness index is calculated as the subject's height divided by &Delta;T (the time between the systolic and diastolic peaks). Providing the height allows this pulse wave index to be calculated.
+
+### Context and Taking it further
+
+The data used in this example is taken from the [PPG Diary Project](https://peterhcharlton.github.io/ppg-diary/index.html). In this study, pulse wave recordings were acquired during different activities of daily living. It would be interesting to investigate whether the stiffness index (thought to be indicative of arterial stiffness) changes during particular activities.
+
 ---
 
 ## Calculating indices from pressure pulse waves
