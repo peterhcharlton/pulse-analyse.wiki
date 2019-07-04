@@ -4,7 +4,7 @@ This page provides a range of examples to allow users to quickly start using Pul
 
 ## Analysing a single pulse wave
 
-In this example a single pulse wave (corresponding to one heart beat) is analysed: the fiducial points are identified, and pulse wave indices are calculated. The results are shown in the plot below:
+In this example PulseAnalyse is used to analyse a single pulse wave (corresponding to one heart beat): it identifies the fiducial points, and calculates pulse wave indices. The results are shown in the plot below:
 
 ![image](https://user-images.githubusercontent.com/9865941/60646997-9530c480-9e34-11e9-92d9-6bb698c6194c.png)
 
