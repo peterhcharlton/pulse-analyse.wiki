@@ -78,12 +78,13 @@ To run the example:
 
 ### Understanding the results
 
-...
+The results provided by PulseAnalyse are helpful for understanding the results. The subject's average heart rate during the minute was 37.3 beats per minute (obtained using `pw_inds.IHR.v`), compared to a usual value of approximately 70 bpm. This corresponds to an average pulse wave duration of 1.61 s (obtained using `pw_inds.T.v`), which is much longer than usual. This explains why the duration of diastole in this plot (approximately 1,200 ms) is much longer than expected. It is interesting to note thought that the duration of systole is not too abnormal, despite the low heart rate.
 
+*Normal values taken from [this article](https://peterhcharlton.github.io/pwdb/pwdb_article.html).*
 
 ### Context
 
-The data used in this example is taken from the [PPG Diary Project](https://peterhcharlton.github.io/ppg-diary/index.html). It is a recording of a single pulse wave, measured whilst the subject was asleep. The subject's average heart rate during the minute was 37.3 beats per minute (obtained from `pw_inds.IHR.v`).
+The data used in this example is taken from the [PPG Diary Project](https://peterhcharlton.github.io/ppg-diary/index.html). It is a recording of a single pulse wave, measured whilst the subject was asleep, which may explain in part why the heart rate was slower than usual during this minute, and why the estimated durations of systole and diastole are longer than one might expect. 
 
 ### Taking it further
 
