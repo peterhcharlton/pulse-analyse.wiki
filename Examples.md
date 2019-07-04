@@ -113,7 +113,7 @@ In this example, PulseAnalyse is used to analyse a pulse wave recording lasting 
 
 ![image](https://user-images.githubusercontent.com/9865941/60675599-a5689400-9e74-11e9-97d6-34578f053c30.png)
 
-This plot shows the approximate durations of systole and diastole for each beat during the minute recording, estimated from the pulse wave.
+Most of the recording contains high quality pulse wave data, but some of it (shown in red) is low quality. Pulse wave indices extracted from the low quality data may be unreliable.
 
 ### Running the example
 
