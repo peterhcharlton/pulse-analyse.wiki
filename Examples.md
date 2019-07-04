@@ -24,6 +24,10 @@ In addition, five pulse wave indices have been calculated:
 
 ### Context
 
+The data used in this example is taken from the [PPG Diary Project](https://peterhcharlton.github.io/ppg-diary/index.html). It is a recording of a single pulse wave, measured using photoplethysmography (the technology used in pulse oximeters) at the thumb whilst the subject was asleep. It is representative of a healthy subject.
+
+### Taking it further
+
 ## Analysing a 1-minute recording
 
 ## Analysing an hour-long recording
