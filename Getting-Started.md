@@ -4,7 +4,7 @@ This page provides key information to allow you to quickly get started with Puls
 
 ## Downloading PulseAnalyse
 
-*PulseAnalyse.m*, a Matlab &reg; script, can be downloaded from [here](https://peterhcharlton.github.io/pulse-analyse/algorithms.html).
+*PulseAnalyse.m*, a Matlab &reg; script, can be downloaded from [here](https://peterhcharlton.github.io/pulse-analyse/download.html).
 
 ## Using PulseAnalyse for the first time
 
