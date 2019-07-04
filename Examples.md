@@ -96,7 +96,7 @@ You could extend this by:
 
 ```temp = corrcoef(pw_inds.T.raw, pw_inds.t_dia.raw); fprintf(['\n Proportion explained by duration of diastole = ' num2str(100*temp(2)^2) ' %'])```
 
-* Consider: Why do the two proportions not add up to 100 %?
+* Consider: Why do the two proportions not add up to 100% ?
 
 ## Analysing an hour-long recording
 
