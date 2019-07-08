@@ -37,4 +37,8 @@ The following options can be used to specify the analysis conducted by PulseAnal
 | *do_filter*                    | 1 | A logical indicating whether or not to filter pulse waves prior to analysis |
 | *save_folder*                  | '' | A string containing the path of a directory in which to save plots |
 | *save_file*                    | '' | A string containing the filename under which to save plots (without an extension) |
-| *beat_detector*                | 'IMS' | The type of beat detector to use when analysing a prolonged recording of multiple pulse waves. Definitions: IMS - [incremental merge segmentation algorithm](https://doi.org/10.1109/EMBC.2012.6346628) (implemented by M.A.F Pimentel as part of the [RRest](https://github.com/peterhcharlton/RRest) toolbox.
+| *beat_detector*                | 'IMS' | The type of beat detector to use when analysing a prolonged recording of multiple pulse waves. Definitions: IMS - [incremental merge segmentation algorithm](https://doi.org/10.1109/EMBC.2012.6346628) (implemented by M.A.F Pimentel as part of the [RRest](https://github.com/peterhcharlton/RRest) toolbox).
+| *verbose*                      | 0 | A logical indicating whether or not to provide text outputs for any warnings |
+| *plot_areas*                   | 0 | A logical indicating whether or not to plot the systolic and diastolic areas on the pulse wave |
+| *plot_pw_only*                 | 0 | A logical indicating whether or not to plot only the pulse wave and not its derivatives |
+| *normalise_pw*                 | 1 | A logical indicating whether or not to normalise the pulse wave to occupy a range of 0 to 1 |
