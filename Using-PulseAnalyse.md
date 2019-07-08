@@ -14,7 +14,7 @@ You will need three items to run PulseAnalyse:
 
 PulseAnalyse can be used to analyse either a single pulse wave, or a pulsatile signal containing multiple pulse waves. The input data, *S*, should be prepared as a structure with the following fields:
 
-* S.v : a vector of signal amplitudes
+* S.v : a vector of signal amplitudes (either a single pulse wave starting at the pulse onset, or a pulsatile signal containing several pulse waves)
 * S.fs : the sampling frequency (in Hz)
 * S.ht : (optional) the subject's height (in metres)
 
