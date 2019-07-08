@@ -195,6 +195,10 @@ All the examples so far have considered a PPG pulse wave. Unless specified other
 To run the example:
 * Use PulseAnalyse to analyse a sample pressure pulse wave, using the command: `PulseAnalyse([],'pressure_example')`.
 
+This will produce an image similar to that shown below:
+
+![image](https://user-images.githubusercontent.com/9865941/60820464-60f13700-a199-11e9-96c8-a52cf177558b.png)
+
 ### Understanding the results
 
 The stiffness index is calculated as the subject's height divided by &Delta;T (the time between the systolic and diastolic peaks). Providing the height allows this pulse wave index to be calculated.
