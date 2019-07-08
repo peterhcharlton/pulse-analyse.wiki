@@ -196,14 +196,18 @@ To run the example:
 * Use PulseAnalyse to analyse a sample pressure pulse wave, using the following command: 
 ``` [pw_inds, fid_pts, pulses, sigs] = PulseAnalyse([],'pressure_example') ```
 
-This will produce an image similar to that shown below:
+This will produce a plot similar to that shown below:
 
 ![image](https://user-images.githubusercontent.com/9865941/60820464-60f13700-a199-11e9-96c8-a52cf177558b.png)
 
-Note that the y-axis has values (of pressure in mmHg). Indeed, the pulse pressure (the amplitude of the pulse wave) measured by PulseAnalyse is 29.6 mmHg (provided in *pw_inds.pulse_amp*).
+Note that the y-axis has values (of pressure in mmHg). Indeed, the pulse pressure (the amplitude of the pulse wave) measured by PulseAnalyse is 29.6 mmHg (provided in *pw_inds.pulse_amp*), which corresponds to that shown on the plot above.
 
 ### Understanding the results
 
-The stiffness index is calculated as the subject's height divided by &Delta;T (the time between the systolic and diastolic peaks). Providing the height allows this pulse wave index to be calculated.
+In this example the *normalise_pw* option has been set to zero, indicating that the pulse wave shouldn't be normalised, and the original units should be retained.
 
 ### Context and Taking it further
+
+Compare the value for *pw_inds.pulse_amp* obtained in this example to that obtained in the first example. Compare the value to that obtained when running the first example without normalising the pulse wave, using the command:
+
+```options.normalise_pw = 0; [pw_inds, fid_pts, pulses, sigs] = PulseAnalyse([], options);```
