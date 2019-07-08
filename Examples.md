@@ -193,11 +193,14 @@ All the examples so far have considered a PPG pulse wave. Unless specified other
 ### Running the example
 
 To run the example:
-* Use PulseAnalyse to analyse a sample pressure pulse wave, using the command: `PulseAnalyse([],'pressure_example')`.
+* Use PulseAnalyse to analyse a sample pressure pulse wave, using the following command: 
+``` [pw_inds, fid_pts, pulses, sigs] = PulseAnalyse([],'pressure_example') ```
 
 This will produce an image similar to that shown below:
 
 ![image](https://user-images.githubusercontent.com/9865941/60820464-60f13700-a199-11e9-96c8-a52cf177558b.png)
+
+Note that the y-axis has values (of pressure in mmHg). Indeed, if you 
 
 ### Understanding the results
 
