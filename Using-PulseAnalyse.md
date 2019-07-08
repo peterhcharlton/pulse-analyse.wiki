@@ -28,8 +28,8 @@ This will calculate the pulse wave indices (*pw_inds*) and provide the amplitude
 
 The following options can be used to specify the analysis conducted by PulseAnalyse:
 
-| Option        | Default        |Definition    |
-| ------------- |:------------- :|:-------------:|
+| Option       | Default     |Definition   |
+| -------------|-------------|-------------|
 | *do_plot*                      | 1 | A logical (1 or 0) indicating whether or not to make plots |
 | *exclude_low_quality_data*     | 1 | A logical indicating whether or not to exclude low quality pulse waves from the calculation of median values of pulse wave indices |
 | *plot_third_deriv*             | 0 | A logical indicating whether or not to plot the third derivative |
