@@ -27,8 +27,10 @@ This will calculate the pulse wave indices (*pw_inds*) and provide the amplitude
 ## Enabling Advanced Functionality through Options
 
 A range of options (listed below) can be specified to adjust the analysis conducted by PulseAnalyse. For instance, whereas the first [example](Examples#1-analysing-a-single-pulse-wave) can be run using the following command with no options specified:
+
 ``` PulseAnalyse ```,
 this could be modified to specify to only plot the pulse wave, and not its derivatives, using:
+
 ``` options.plot_pw_only = 1; PulseAnalyse([], options) ```
 
 
