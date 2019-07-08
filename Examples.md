@@ -200,7 +200,7 @@ This will produce an image similar to that shown below:
 
 ![image](https://user-images.githubusercontent.com/9865941/60820464-60f13700-a199-11e9-96c8-a52cf177558b.png)
 
-Note that the y-axis has values (of pressure in mmHg). Indeed, if you 
+Note that the y-axis has values (of pressure in mmHg). Indeed, the pulse pressure (the amplitude of the pulse wave) measured by PulseAnalyse is 29.6 mmHg (provided in *pw_inds.pulse_amp*).
 
 ### Understanding the results
 
