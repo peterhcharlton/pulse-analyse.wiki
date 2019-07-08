@@ -23,3 +23,18 @@ At its simplest, PulseAnalyse can be called using
 ``[pw_inds,fid_pts] = PulseAnalyse(S);``
 
 This will calculate the pulse wave indices (*pw_inds*) and provide the amplitudes and timings of the fiducial points (*fid_pts*) on the pulse wave (or pulsatile signal) provided by *S*. You can quickly get started with an example pulse wave by following the *[Analysing a single pulse wave example](Examples#analysing-a-single-pulse-wave)*.
+
+## Options
+
+The following options can be used to specify the analysis conducted by PulseAnalyse:
+
+| Option        | Default        |Definition    |
+| ------------- |:------------- :|:-------------:|
+| *do_plot*                      | 1 | A logical (1 or 0) indicating whether or not to make plots |
+| *exclude_low_quality_data*     | 1 | A logical indicating whether or not to exclude low quality pulse waves from the calculation of median values of pulse wave indices |
+| *plot_third_deriv*             | 0 | A logical indicating whether or not to plot the third derivative |
+| *close_figures*                | 1 | A logical indicating whether or not to close all Matlab figures before running the analysis |
+| *do_filter*                    | 1 | A logical indicating whether or not to filter pulse waves prior to analysis |
+| *save_folder*                  | '' | A string containing the path of a directory in which to save plots |
+| *save_file*                    | '' | A string containing the filename under which to save plots (without an extension) |
+| *beat_detector*                | 'IMS' | The type of beat detector to use when analysing a prolonged recording of multiple pulse waves. Definitions: IMS - [incremental merge segmentation algorithm](https://doi.org/10.1109/EMBC.2012.6346628) (implemented by M.A.F Pimentel as part of the [RRest](https://github.com/peterhcharlton/RRest) toolbox.
