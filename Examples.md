@@ -188,3 +188,5 @@ The data used in this example is taken from the [PPG Diary Project](https://pete
 
 ## Calculating indices from pressure pulse waves
 
+All the examples so far have considered a PPG pulse wave. Unless specified otherwise, PulseAnalyse normalises pulse waves to occupy the range of 0 to 1. This is usually appropriate for a PPG pulse wave, as PPG recordings are often not associated with units. However, a pressure pulse wave is often associated with units (such as mmHg). This example demonstrates how to use PulseAnalyse when a pulse wave has units associated with it.
+
