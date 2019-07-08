@@ -24,9 +24,13 @@ At its simplest, PulseAnalyse can be called using
 
 This will calculate the pulse wave indices (*pw_inds*) and provide the amplitudes and timings of the fiducial points (*fid_pts*) on the pulse wave (or pulsatile signal) provided by *S*. You can quickly get started with an example pulse wave by following the *[Analysing a single pulse wave example](Examples#1-analysing-a-single-pulse-wave)*.
 
-## Options
+## Enabling Advanced Functionality through Options
 
-The following options can be used to specify the analysis conducted by PulseAnalyse:
+A range of options (listed below) can be specified to adjust the analysis conducted by PulseAnalyse. For instance, whereas the first [example](Examples#1-analysing-a-single-pulse-wave) can be run using the following command with no options specified:
+``` PulseAnalyse ```,
+this could be modified to specify to only plot the pulse wave, and not its derivatives, using:
+``` options.plot_pw_only = 1; PulseAnalyse([], options) ```
+
 
 | Option       | Default     |Definition   |
 | -------------|-------------|-------------|
