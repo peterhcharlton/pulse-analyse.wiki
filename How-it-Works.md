@@ -44,13 +44,17 @@ The most notable step taken during the setup is to determine whether a single pu
 
 # Beat Detection
 
-This step detects individual beats (i.e. pulse waves) within the signal. It also identifies the point of maximum amplitude within each pulse wave (i.e. the pulse wave peaks).
+This step detects individual beats (i.e. pulse waves) within the signal. It also identifies the point of maximum amplitude within each pulse wave (i.e. the pulse wave peaks). The process differs depending on whether the input signal contains a single, or multiple, pulse waves:
 
 ### Input signal is a single pulse wave
 
 The beat onset and end are simply the first and last point on the input signal.
 
 ### Input signal contains multiple pulse waves
+
+In this case, individual beats are detected by:
+* Filtering the signal to eliminate frequencies outside of 0.2 - 35 Hz.
+* Detecting beats using the [incremental merge segmentation algorithm](https://doi.org/10.1109/EMBC.2012.6346628) (implemented by M.A.F Pimentel as part of the [RRest](https://github.com/peterhcharlton/RRest) toolbox).
 
 <a name="quality_assess" />
 
