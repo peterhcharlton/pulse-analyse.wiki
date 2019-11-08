@@ -4,6 +4,8 @@ This page describes the technical details of how the PulseAnalyse tool works.
 
 PulseAnalyse performs several steps to analyse arterial pulse waves, as follows. Click on the links to find out more about each step.
 
+0. <a href="setup">Setup</a>
+
 1. <a href="#beat_detect">Beat Detection</a>
 
 2. <a href="#quality_assess">Signal Quality Assessment</a>
@@ -25,6 +27,18 @@ PulseAnalyse performs several steps to analyse arterial pulse waves, as follows.
 10. <a href="#pw_inds">Make plots</a> 
 
 Further details on each of these steps are now provided.
+
+<a name="setup" />
+
+# Setup
+
+The most notable step taken during the setup is to determine whether a single pulse wave, or multiple pulse waves, have been provided as an input. If the duration of the input signal is less than 2.5 seconds, then it is assumed that it contains a single pulse wave. If it is more than 2.5 seconds, then it is assumed that it contains multiple pulse waves.
+
+| Input Signal Duration | Assumed nature of signal |
+| -------------|-------------|
+| <= 2.5 secs | single pulse wave |
+| > 2.5 secs  | multiple pulse waves |
+
 
 <a name="beat_detect" />
 
