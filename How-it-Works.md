@@ -44,6 +44,14 @@ The most notable step taken during the setup is to determine whether a single pu
 
 # Beat Detection
 
+This step detects individual beats (i.e. pulse waves) within the signal. It also identifies the point of maximum amplitude within each pulse wave (i.e. the pulse wave peaks).
+
+### Input signal is a single pulse wave
+
+The beat onset and end are simply the first and last point on the input signal.
+
+### Input signal contains multiple pulse waves
+
 <a name="quality_assess" />
 
 # Signal Quality Assessment
