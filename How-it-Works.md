@@ -36,7 +36,7 @@ The most notable step taken during the setup is to determine whether a single pu
 
 | Input Signal Duration | Assumed nature of signal |
 | -------------|-------------|
-| <= 2.5 secs | single pulse wave |
+| &le; 2.5 secs | single pulse wave |
 | > 2.5 secs  | multiple pulse waves |
 
 
