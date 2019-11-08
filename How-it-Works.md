@@ -17,7 +17,9 @@ PulseAnalyse performs several steps to analyse arterial pulse waves, as follows.
 6. <a href="#what_not">What does PulseAnalyse not do?
 
 <a name="beat_detect" />
+
 # Beat Detection
 
 <a name="quality_assess" />
+
 # Signal Quality Assessment
