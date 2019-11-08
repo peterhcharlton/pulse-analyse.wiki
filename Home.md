@@ -2,8 +2,6 @@
 
 This page provides an overview of PulseAnalyse, a tool for analysing arterial pulse waves. Detailed technical information is available from the pages listed on the right hand side. 
 
-> ***News:** This set of wiki pages is currently being prepared for the release of the first version of PulseAnalyse. We hope to release the code shortly. We apologise for any inconvenience.*
-
 1. <a href="#what_is">What is PulseAnalyse?</a>
 
 2. <a href="#why">Why is PulseAnalyse helpful?
