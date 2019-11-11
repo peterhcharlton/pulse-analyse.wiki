@@ -115,6 +115,8 @@ The remainder of the analysis is performed using this single, average pulse wave
 
 # Calculate Derivatives</a>
 
+The first, second and third derivatives of the pulse wave(s) are calculated using 9-point Savitzky-Golay filtering, using the coefficients provided in [ref](https://doi.org/10.1021/ac00205a007).
+
 <a name="fid_pts" />
 
 # Identify Fiducial Points</a>
