@@ -32,7 +32,7 @@ This will calculate the pulse wave indices (*pw_inds*) and provide the amplitude
 
 PulseAnalyse returns the following outputs:
 
-* *pw_inds*:
+* _pw_inds_:
 * *fid_pts*:
 * *pulses*:
 * *sigs*:
