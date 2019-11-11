@@ -95,15 +95,21 @@ The reference values should be provided using two of: `options.calib_sbp`, `opti
 _optional:_ performed if `up.options.tran_func` is 1.
 
 This transforms a peripheral pressure signal into an estimate of a central pressure signal. Brachial, radial and carotid pressure signals can be transformed into an estimated central (aortic) signal. Since different transfer functions are used for each peripheral pressure signal site, the site of the input signal must be specified using `options.sig_type` as one of:
-* Brachial: `options.sig_type = 'brachABP'`
-* Radial: `options.sig_type = 'radiaABP'`
-* Carotid: `options.sig_type = 'carotABP'`
+* Brachial: `options.sig_type = 'brachABP'` (uses the transfer function reported in [ref](https://doi.org/10.1093/eurheartj/14.2.160).
+* Radial: `options.sig_type = 'radiaABP'` (uses the transfer function reported in [ref](https://doi.org/10.1093/eurheartj/14.2.160).
+* Carotid: `options.sig_type = 'carotABP'` (uses the transfer function reported in [ref](https://doi.org/10.1152/ajpheart.1996.271.6.H2399).
 
 Only the shapes of the pulse waves are changed, and not their timings.
 
 <a name="ave_pw" />
 
 # Calculate Average Pulse Wave</a>
+
+_optional:_ performed if `up.options.calc_average_pw` is 1.
+
+This calculates a single, average, pulse wave from all of the pulse waves in a recording. Pulse waves are aligned by the point of maximum upslope. An average pulse wave is calculated as the average shape of high quality pulse waves (with duration equal to the median pulse wave duration).
+
+The remainder of the analysis is performed using this single, average pulse wave (and the locations of pulse onsets and peaks are adjusted accordingly).
 
 <a name="calc_derivs" />
 
