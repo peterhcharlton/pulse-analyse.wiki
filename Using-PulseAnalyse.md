@@ -12,17 +12,25 @@ You will need three items to run PulseAnalyse:
 
 ## Basic Functionality
 
-PulseAnalyse can be used to analyse either a single pulse wave, or a pulsatile signal containing multiple pulse waves. The input data, *S*, should be prepared as a structure with the following fields:
+PulseAnalyse can be used to analyse either a single pulse wave, or a pulsatile signal containing multiple pulse waves. 
+
+### Inputs
+The input data, *S*, should be prepared as a structure with the following fields:
 
 * S.v : a vector of signal amplitudes (either a single pulse wave starting at the pulse onset, or a pulsatile signal containing several pulse waves)
 * S.fs : the sampling frequency (in Hz)
 * S.ht : (optional) the subject's height (in metres)
 
+### Running PulseAnalyse
 At its simplest, PulseAnalyse can be called using
 
 ``[pw_inds,fid_pts] = PulseAnalyse(S);``
 
 This will calculate the pulse wave indices (*pw_inds*) and provide the amplitudes and timings of the fiducial points (*fid_pts*) on the pulse wave (or pulsatile signal) provided by *S*. You can quickly get started with an example pulse wave by following the *[Analysing a single pulse wave example](Examples#1-analysing-a-single-pulse-wave)*.
+
+### Outputs
+
+
 
 ## Enabling Advanced Functionality through Options
 
