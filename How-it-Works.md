@@ -71,6 +71,7 @@ _optional:_ performed if `up.options.do_filter` is 1.
 This filters the signal to eliminate:
 * high frequency content above approximately 17.5 Hz.
 * low frequency content below approximately 0.2 Hz. (In the case of a single pulse wave, low frequency content is removed by subtracting the baseline - a straight line between the pulse wave onset and the pulse wave end).
+
 (the filter characteristics are specified by `up.filtering.fiducial_points.elim_low_freqs`)
 
 The filtering can result in slight changes to the locations of the pulse onsets. Therefore, new locations are obtained by adjusting the old locations to the locations of the minimum pulse wave values with 0.05 s of the old locations. (the tolerance is specified by `up.paramSet.onset_tol`)
@@ -78,6 +79,12 @@ The filtering can result in slight changes to the locations of the pulse onsets.
 <a name="calibration" />
 
 # Calibration</a>
+
+_optional:_ performed if `up.options.calibrate_pw` is 1.
+
+This calibrates a pressure signal using reference blood pressure (BP) values. Two approaches can be taken:
+* Provide reference systolic and diastolic (SBP and DBP) values: each pulse wave is scaled and offset to occupy the range between the reference SBP and DBP.
+* Provide reference mean and diastolic (MAP and DBP) values: each pulse wave is scaled and offset to have the MAP and DBP values.
 
 <a name="transform" />
 
