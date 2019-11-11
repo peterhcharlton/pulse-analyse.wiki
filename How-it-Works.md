@@ -24,7 +24,7 @@ PulseAnalyse performs several steps to analyse arterial pulse waves, as follows.
 
 9. <a href="#pw_inds">Calculate Pulse Wave Indices</a>
 
-10. <a href="#pw_inds">Make plots</a> 
+10. <a href="#make_plots">Make plots</a> 
 
 Further details on each of these steps are now provided.
 
@@ -158,6 +158,6 @@ The following pulse wave indices are calculated:
 | _IHR_  | instantaneous heart rate (bpm) |
 | ... | ... |
 
-<a name="pw_inds" />
+<a name="make_plots" />
 
 # Make plots</a> 
