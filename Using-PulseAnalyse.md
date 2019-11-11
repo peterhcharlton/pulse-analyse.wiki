@@ -36,11 +36,8 @@ PulseAnalyse returns the following outputs:
 * *fid_pts*: A structure containing:
 
    1. fid_pts.ind: the indices of the fiducial points
-
    2. fid_pts.amp: the ampltiudes of the fiducial points
-
    3. fid_pts.amp_norm: the amplitudes of the fiducial points (when the pulse wave is normalised to occupy a range of 0 to 1) 
-
    4. fid_pts.t: the times of the fiducial points (relative to pulse wave onsets)
 
    For instance, fid_pts.ind.dic provides the indices of the dicrotic notch(es).
@@ -48,9 +45,7 @@ PulseAnalyse returns the following outputs:
 * *pulses*: A structure containing information on the pulses:
 
    1. pulses.peaks    - the indices of systolic peaks
-
    2. pulses.onsets   - the indices of pulse onsets (i.e. beginning of systole)
-
    3. pulses.quality  - a logical indicating the signal quality of each pulse (true indicates high quality)
 
 * *sigs*: A structure containing the following signals:
