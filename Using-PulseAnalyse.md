@@ -53,9 +53,15 @@ PulseAnalyse returns the following outputs:
 
    3. pulses.quality  - a logical indicating the signal quality of each pulse (true indicates high quality)
 
-* *sigs*:
+* *sigs*: A structure containing the following signals:
 
-For instance, these are returned when running
+   1. sigs.orig - the original signal
+   2. sigs.filt - a filtered signal (if the filtering option is enabled)
+   3. sigs.first_d - first derivative
+   4. sigs.second_d - second derivative
+   5. sigs.third_d - third derivative
+
+For instance, this full set of outputs is returned when running
 
 ``[pw_inds,fid_pts,pulses,sigs] = PulseAnalyse(S);``
 
