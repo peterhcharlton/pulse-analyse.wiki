@@ -92,6 +92,15 @@ The reference values should be provided using two of: `options.calib_sbp`, `opti
 
 # Transforming to a Central Pressure Signal</a>
 
+_optional:_ performed if `up.options.tran_func` is 1.
+
+This transforms a peripheral pressure signal into an estimate of a central pressure signal. Brachial, radial and carotid pressure signals can be transformed into an estimated central (aortic) signal. Since different transfer functions are used for each peripheral pressure signal site, the site of the input signal must be specified using `options.sig_type` as one of:
+* Brachial: `options.sig_type = 'brachABP'`
+* Radial: `options.sig_type = 'radiaABP'`
+* Carotid: `options.sig_type = 'carotABP'`
+
+Only the shapes of the pulse waves are changed, and not their timings.
+
 <a name="ave_pw" />
 
 # Calculate Average Pulse Wave</a>
