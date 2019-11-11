@@ -68,6 +68,13 @@ Next, signal quality is assessed using an adaptation of the algorithm presented 
 
 _optional:_ performed if `up.options.do_filter` is 1.
 
+This filters the signal to eliminate:
+* high frequency content above approximately 17.5 Hz.
+* low frequency content below approximately 0.2 Hz. (In the case of a single pulse wave, low frequency content is removed by subtracting the baseline - a straight line between the pulse wave onset and the pulse wave end).
+(the filter characteristics are specified by `up.filtering.fiducial_points.elim_low_freqs`)
+
+The filtering can result in slight changes to the locations of the pulse onsets. Therefore, new locations are obtained by adjusting the old locations to the locations of the minimum pulse wave values with 0.05 s of the old locations. (the tolerance is specified by `up.paramSet.onset_tol`)
+
 <a name="calibration" />
 
 # Calibration</a>
