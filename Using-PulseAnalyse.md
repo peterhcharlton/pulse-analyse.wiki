@@ -34,9 +34,13 @@ PulseAnalyse returns the following outputs:
 
 * *pw_inds*: A structure containing the calculated pulse wave indices. For instance, pw_inds.AI.v is the value of the augmentation index (AI). If the input S contains several pulses, then  pw_inds.AI.v is the median AI value, and pw_inds.AI.raw is a vector of raw values for each pulse.
 * *fid_pts*: A structure containing:
+
 ⋅⋅⋅fid_pts.ind: the indices of the fiducial points
+
 ⋅⋅⋅fid_pts.amp: the ampltiudes of the fiducial points
+
 ⋅⋅⋅fid_pts.amp_norm: the amplitudes of the fiducial points (when the pulse wave is normalised to occupy a range of 0 to 1) 
+
 ⋅⋅⋅fid_pts.t: the times of the fiducial points
 
 ⋅⋅⋅For instance, fid_pts.ind.dic provides the indices of the dicrotic notch(es).
