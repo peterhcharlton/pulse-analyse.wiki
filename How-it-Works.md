@@ -150,6 +150,14 @@ The following values are provided for each fiducial point:
 
 # Calculate Pulse Wave Indices</a>
 
+The following pulse wave indices are calculated:
+
+| Pulse Wave Index | Definition |
+| -------------|-------------|
+| _T_  | pulse wave duration (secs) |
+| _IHR_  | instantaneous heart rate (bpm) |
+| ... | ... |
+
 <a name="pw_inds" />
 
 # Make plots</a> 
