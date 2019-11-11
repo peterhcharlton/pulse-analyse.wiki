@@ -121,23 +121,7 @@ The first, second and third derivatives of the pulse wave(s) are calculated usin
 
 # Identify Fiducial Points</a>
 
-The following fiducial points are identified on each pulse wave:
-
-| Fiducial Point | Procedure |
-| -------------|-------------|
-| _a_  | tbc |
-| _b_  | tbc |
-| _c_  | tbc |
-| _d_  | tbc |
-| _e_  | tbc |
-| _s_  | tbc |
-| _dia_  | tbc |
-| _dic_  | tbc |
-| _p1pk_  | tbc |
-| _p1in_  | tbc |
-| _p2pk_  | tbc |
-| _p2in_  | tbc |
-| _ms_  | tbc |
+The fiducial points listed [here](https://github.com/peterhcharlton/pulse-analyse/wiki/Fiducial-Points) are identified on each pulse wave.
 
 The following values are provided for each fiducial point:
 * The index of the fiducial point in the signal.
