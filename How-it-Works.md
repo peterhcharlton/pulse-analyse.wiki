@@ -86,6 +86,8 @@ This calibrates a pressure signal using reference blood pressure (BP) values. Tw
 * Provide reference systolic and diastolic (SBP and DBP) values: each pulse wave is scaled and offset to occupy the range between the reference SBP and DBP.
 * Provide reference mean and diastolic (MAP and DBP) values: each pulse wave is scaled and offset to have the MAP and DBP values.
 
+The reference values should be provided using two of: `options.calib_sbp`, `options.calib_dbp`, and `options.calib_map`.
+
 <a name="transform" />
 
 # Transforming to a Central Pressure Signal</a>
