@@ -30,7 +30,16 @@ This will calculate the pulse wave indices (*pw_inds*) and provide the amplitude
 
 ### Outputs
 
+PulseAnalyse returns the following outputs:
 
+* *pw_inds*:
+* *fid_pts*:
+* *pulses*:
+* *sigs*:
+
+For instance, these are returned when running
+
+``[pw_inds,fid_pts,pulses,sigs] = PulseAnalyse(S);``
 
 ## Enabling Advanced Functionality through Options
 
