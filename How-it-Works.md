@@ -60,9 +60,13 @@ In this case, individual beats are detected by:
 
 # Signal Quality Assessment
 
+Next, signal quality is assessed using an adaptation of the algorithm presented in [ref](https://doi.org/10.1109/JBHI.2014.2338351). This algorithm determines the quality of the signal by assessing the consistency of pulse wave shapes. It assigns either high or low quality to each beat.
+
 <a name="filtering" />
 
 # Filtering
+
+_optional:_ performed if `up.options.do_filter` is 1.
 
 <a name="calibration" />
 
