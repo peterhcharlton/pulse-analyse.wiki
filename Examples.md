@@ -131,6 +131,10 @@ To run the example:
 
 ```figure('Position', [20,20, 800,400]), ftsize = 16; t = [0:length(sigs.filt)-1]/(60*sigs.fs); plot(t, sigs.filt), hold on, for pulse_no = 1 : length(pulses.quality)-1, if ~pulses.quality(pulse_no), rel_els = pulses.onsets(pulse_no):pulses.onsets(pulse_no+1); plot(t(rel_els), sigs.filt(rel_els), 'r'), end, end, xlim([0, t(end)]), xlabel('Time (min)', 'FontSize', ftsize), ylabel('PPG signal', 'FontSize', ftsize), set(gca, 'FontSize', ftsize, 'YTick', [], 'XGrid', 'on'), ylim([-1e4, 1e4]), l = legend({'High Quality', 'Low Quality'}); box off```
 
+* You may also be interested to zoom in on a period of artifact (using some artistic licence):
+
+```figure('Position', [20,20, 1000,300]), subplot('Position', [0.03, 0.16, 0.96, 0.83]), ftsize = 16; t = [0:length(sigs.filt)-1]/sigs.fs; rel_els = t>=3006 & t<=3046; plot(t(rel_els)-min(t(rel_els)), sigs.filt(rel_els), 'b', 'LineWidth', 2), hold on, low_qual_els = t>=3018.46 & t<= 3032.86; plot(t(low_qual_els)-min(t(rel_els)), sigs.filt(low_qual_els), 'r', 'LineWidth', 2), xlim([0, max(t(rel_els))-min(t(rel_els))]), xlabel('Time (s)', 'FontSize', ftsize), ylabel('PPG signal', 'FontSize', ftsize), set(gca, 'FontSize', ftsize, 'YTick', [], 'XGrid', 'on'), ylim([-3460, 3490]), l = legend({'High Quality', 'Low Quality'}); box off```
+
 ### Understanding the results
 
 94% of the pulse waves in this hour long recording were deemed to be of high quality by PulseAnalyse (obtained using `100*mean(pulses.quality)`). The examples below show pulse waves identified as high and low quality, where the low quality pulse wave has a quite different shape. The different shape was recognised by the algorithm, and flagged as low quality.
